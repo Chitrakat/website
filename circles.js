@@ -21,7 +21,7 @@ src(s0)
 // sandbox - end
 
 function setup() {
-	createCanvas(windowWidth, windowHeight);
+	createCanvas(windowWidth - 10, windowHeight - 10);
     background(0);
     frameRate(20);
 
@@ -116,7 +116,7 @@ class movingObject{
 
 // Handle window resizing for responsive canvas and elements
 function windowResized() {
-    resizeCanvas(windowWidth, windowHeight);
+    resizeCanvas(windowWidth-10, windowHeight-10);
     H.pixelDensity(0.3);
     // Optionally, re-calculate any values that depend on width/height
     // e.g., update random1, random2, random3 if needed
