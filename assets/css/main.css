@@ -28,7 +28,8 @@ body {
 	margin: 0;
 	padding: 0;
 	min-height: 100vh;
-	font-family: 'Montserrat', Arial, sans-serif;
+	/* font-family: 'Montserrat', Arial, sans-serif; */
+	font-family: 'Hubot Sans', Arial, sans-serif;
 	background: var(--primary-bg);
 	color: var(--text);
 }
